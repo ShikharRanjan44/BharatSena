@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Track key indicators where India is lagging: hunger, poverty, press freedom, education, and corruption.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bharatsena.example/stats.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bharat Sena | India Gap Stats">
+  <meta property="og:description" content="A public dashboard of key indicators where India needs urgent progress.">
+  <meta property="og:url" content="https://bharatsena.example/stats.html">
+  <meta property="og:site_name" content="Bharat Sena">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bharat Sena | India Gap Stats">
+  <meta name="twitter:description" content="See key development indicators where India is still behind and where action is needed.">
+  <title>Bharat Sena | India Gap Stats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Bharat Sena Home">Bharat Sena</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="reels.html">Reels</a>
+        <a href="stats.html" class="current">Stats</a>
+        <a href="ngos.html">NGOs</a>
+        <a href="volunteer.html">Volunteer</a>
+      </nav>
+      <a class="btn btn-small" href="donate.html">Donate</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section">
+      <div class="container narrow">
+        <p class="eyebrow">India Progress Dashboard</p>
+        <h1>Where We Are Falling Behind</h1>
+        <p class="hero-sub">Use this page to educate citizens with transparent indicators on hunger, poverty, press freedom, education, and corruption.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <div class="profile-panel">
+          <h2>Community Profile</h2>
+          <p class="gap-note">Create your profile once, then post and discuss across all stat topics.</p>
+          <form id="profile-form" class="discussion-form" novalidate>
+            <label for="profile-username">Username</label>
+            <input id="profile-username" name="username" type="text" minlength="3" maxlength="30" required>
+            <label for="profile-password">Password</label>
+            <input id="profile-password" name="password" type="password" minlength="6" maxlength="40" required>
+            <div class="hero-actions">
+              <button type="submit" class="btn">Sign Up / Sign In</button>
+              <button type="button" id="signout-btn" class="btn btn-outline">Sign Out</button>
+            </div>
+            <p id="profile-status" class="discussion-status" role="status" aria-live="polite"></p>
+          </form>
+          <p id="active-profile" class="profile-active">Not signed in</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="kpi-strip reveal">
+          <article>
+            <p class="kpi-label">Topics Tracked</p>
+            <h3>5</h3>
+          </article>
+          <article>
+            <p class="kpi-label">Community Posts</p>
+            <h3>Live</h3>
+          </article>
+          <article>
+            <p class="kpi-label">Updated</p>
+            <h3>2026</h3>
+          </article>
+        </div>
+
+        <div class="stats-grid">
+          <article class="gap-card reveal">
+            <h2>Global Hunger</h2>
+            <p class="gap-meta">Global Hunger Index</p>
+            <p class="gap-number">Rank: 105 / 127</p>
+            <div class="progress-track"><span class="progress-fill" style="--value: 83%;"></span></div>
+            <p class="gap-note">Higher rank number means weaker relative performance.</p>
+            <a href="https://www.globalhungerindex.org/" target="_blank" rel="noopener noreferrer">Source</a>
+            <section class="discussion" aria-label="Global Hunger community discussion">
+              <h3>Community Discussion</h3>
+              <form class="discussion-form" data-topic="hunger" novalidate>
+                <label for="comment-hunger">Your Comment</label>
+                <textarea id="comment-hunger" name="comment" rows="3" maxlength="280" required></textarea>
+                <button type="submit" class="btn btn-outline">Post</button>
+                <p class="discussion-status" role="status" aria-live="polite"></p>
+              </form>
+              <ul class="discussion-list" data-topic="hunger" aria-label="Global Hunger comments"></ul>
+            </section>
+          </article>
+
+          <article class="gap-card reveal">
+            <h2>Poverty</h2>
+            <p class="gap-meta">Population below national poverty line</p>
+            <p class="gap-number">Sample: 12%+</p>
+            <div class="progress-track"><span class="progress-fill" style="--value: 62%;"></span></div>
+            <p class="gap-note">Replace with your latest verified state or national estimate.</p>
+            <a href="https://data.worldbank.org/" target="_blank" rel="noopener noreferrer">Source</a>
+            <section class="discussion" aria-label="Poverty community discussion">
+              <h3>Community Discussion</h3>
+              <form class="discussion-form" data-topic="poverty" novalidate>
+                <label for="comment-poverty">Your Comment</label>
+                <textarea id="comment-poverty" name="comment" rows="3" maxlength="280" required></textarea>
+                <button type="submit" class="btn btn-outline">Post</button>
+                <p class="discussion-status" role="status" aria-live="polite"></p>
+              </form>
+              <ul class="discussion-list" data-topic="poverty" aria-label="Poverty comments"></ul>
+            </section>
+          </article>
+
+          <article class="gap-card reveal">
+            <h2>Press Freedom</h2>
+            <p class="gap-meta">World Press Freedom Index</p>
+            <p class="gap-number">Rank: 151 / 180</p>
+            <div class="progress-track"><span class="progress-fill" style="--value: 84%;"></span></div>
+            <p class="gap-note">A weaker rank indicates reduced media freedom conditions.</p>
+            <a href="https://rsf.org/en/index" target="_blank" rel="noopener noreferrer">Source</a>
+            <section class="discussion" aria-label="Press Freedom community discussion">
+              <h3>Community Discussion</h3>
+              <form class="discussion-form" data-topic="press-freedom" novalidate>
+                <label for="comment-press-freedom">Your Comment</label>
+                <textarea id="comment-press-freedom" name="comment" rows="3" maxlength="280" required></textarea>
+                <button type="submit" class="btn btn-outline">Post</button>
+                <p class="discussion-status" role="status" aria-live="polite"></p>
+              </form>
+              <ul class="discussion-list" data-topic="press-freedom" aria-label="Press Freedom comments"></ul>
+            </section>
+          </article>
+
+          <article class="gap-card reveal">
+            <h2>Education</h2>
+            <p class="gap-meta">Learning outcomes and literacy quality</p>
+            <p class="gap-number">Literacy is improving, but quality gaps remain</p>
+            <div class="progress-track"><span class="progress-fill" style="--value: 58%;"></span></div>
+            <p class="gap-note">Add ASER, UDISE+, or NAS numbers for stronger local context.</p>
+            <a href="https://www.education.gov.in/" target="_blank" rel="noopener noreferrer">Source</a>
+            <section class="discussion" aria-label="Education community discussion">
+              <h3>Community Discussion</h3>
+              <form class="discussion-form" data-topic="education" novalidate>
+                <label for="comment-education">Your Comment</label>
+                <textarea id="comment-education" name="comment" rows="3" maxlength="280" required></textarea>
+                <button type="submit" class="btn btn-outline">Post</button>
+                <p class="discussion-status" role="status" aria-live="polite"></p>
+              </form>
+              <ul class="discussion-list" data-topic="education" aria-label="Education comments"></ul>
+            </section>
+          </article>
+
+          <article class="gap-card reveal">
+            <h2>Corruption</h2>
+            <p class="gap-meta">Corruption Perceptions Index</p>
+            <p class="gap-number">Score: 38 / 100</p>
+            <div class="progress-track"><span class="progress-fill" style="--value: 62%;"></span></div>
+            <p class="gap-note">Lower score indicates higher perceived corruption risk.</p>
+            <a href="https://www.transparency.org/en/cpi" target="_blank" rel="noopener noreferrer">Source</a>
+            <section class="discussion" aria-label="Corruption community discussion">
+              <h3>Community Discussion</h3>
+              <form class="discussion-form" data-topic="corruption" novalidate>
+                <label for="comment-corruption">Your Comment</label>
+                <textarea id="comment-corruption" name="comment" rows="3" maxlength="280" required></textarea>
+                <button type="submit" class="btn btn-outline">Post</button>
+                <p class="discussion-status" role="status" aria-live="polite"></p>
+              </form>
+              <ul class="discussion-list" data-topic="corruption" aria-label="Corruption comments"></ul>
+            </section>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <h2>Important Note</h2>
+        <p>These values are for awareness and should be reviewed periodically. For public campaigns, use the latest verified numbers from official and global datasets and include the year beside every statistic.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <p>&copy; 2026 Bharat Sena. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

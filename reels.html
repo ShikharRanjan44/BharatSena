@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Watch short civic awareness reels on hunger, poverty, corruption, education, and press freedom.">
+  <title>Bharat Sena | Reels and Shorts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Bharat Sena Home">Bharat Sena</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="reels.html" class="current">Reels</a>
+        <a href="stats.html">Stats</a>
+        <a href="ngos.html">NGOs</a>
+        <a href="volunteer.html">Volunteer</a>
+      </nav>
+      <a class="btn btn-small" href="donate.html">Donate</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section">
+      <div class="container narrow">
+        <p class="eyebrow">Short-Form Civic Media</p>
+        <h1>Reels and Shorts</h1>
+        <p class="hero-sub">Use quick videos to educate, motivate, and activate citizens around India’s key development gaps.</p>
+        <div class="hero-actions">
+          <a class="btn" href="stats.html">Explore Stats</a>
+          <a class="btn btn-outline" href="ngos.html">Take Action with NGOs</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="chip-row" id="reel-filter-row">
+          <button type="button" class="chip-btn active" data-topic="all">All</button>
+          <button type="button" class="chip-btn" data-topic="hunger">Hunger</button>
+          <button type="button" class="chip-btn" data-topic="poverty">Poverty</button>
+          <button type="button" class="chip-btn" data-topic="press">Press Freedom</button>
+          <button type="button" class="chip-btn" data-topic="education">Education</button>
+        </div>
+
+        <div class="media-grid" id="reel-grid">
+          <article class="media-card reveal" data-topic="hunger">
+            <div class="media-frame">
+              <video controls preload="metadata" poster="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="media-body">
+              <p class="icon-label">Hunger</p>
+              <h3>Why Nutrition Is Still a Crisis</h3>
+              <p>A 60-second breakdown of child malnutrition and local food support solutions.</p>
+              <a class="btn btn-outline" href="stats.html">Discuss in Stats</a>
+            </div>
+          </article>
+
+          <article class="media-card reveal" data-topic="poverty">
+            <div class="media-frame">
+              <video controls preload="metadata" poster="https://images.unsplash.com/photo-1469571486292-b53601020d00?auto=format&fit=crop&w=1200&q=80">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="media-body">
+              <p class="icon-label">Poverty</p>
+              <h3>Hidden Economic Stress in Families</h3>
+              <p>Ground snapshots of household-level financial pressure and support systems.</p>
+              <a class="btn btn-outline" href="stats.html">Discuss in Stats</a>
+            </div>
+          </article>
+
+          <article class="media-card reveal" data-topic="press">
+            <div class="media-frame">
+              <video controls preload="metadata" poster="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-15s.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="media-body">
+              <p class="icon-label">Press Freedom</p>
+              <h3>Why Independent Media Matters</h3>
+              <p>Quick stories from journalists and local media workers.</p>
+              <a class="btn btn-outline" href="stats.html">Discuss in Stats</a>
+            </div>
+          </article>
+
+          <article class="media-card reveal" data-topic="education">
+            <div class="media-frame">
+              <video controls preload="metadata" poster="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-20s.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="media-body">
+              <p class="icon-label">Education</p>
+              <h3>Classroom Reality Check</h3>
+              <p>Attendance, learning outcomes, and district-level education gaps in one short.</p>
+              <a class="btn btn-outline" href="stats.html">Discuss in Stats</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <p>&copy; 2026 Bharat Sena. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
